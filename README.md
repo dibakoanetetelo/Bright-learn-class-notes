@@ -1,1 +1,0 @@
-# Bright-learn-class-notes
